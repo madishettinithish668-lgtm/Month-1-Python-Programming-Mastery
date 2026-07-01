@@ -1,0 +1,26 @@
+Sample Usage Flow
+
+1. Run the application:
+   python main.py
+
+2. Choose Notes Manager:
+   Enter 2
+
+3. Add a note:
+   Enter 2
+   Title: Python Learning Resources
+   Content: Real Python, Corey Schafer, Python Docs
+
+4. Go back and use Calculator:
+   Enter 7 to return
+   Enter 1 for Calculator
+
+5. Perform calculation:
+   Enter 1 for Addition
+   First number: 10
+   Second number: 20
+   Output: 30
+
+6. Create backup:
+   Go to Backup & Restore
+   Select Create Backup

@@ -1,0 +1,40 @@
+==================================================
+            PERSONAL PRODUCTIVITY SUITE
+==================================================
+MAIN MENU:
+1. Calculator Tool
+2. Notes Manager
+3. Timer & Stopwatch
+4. File Organizer
+5. Unit Converter
+6. Backup & Restore
+7. About Project
+8. Exit
+
+Enter your choice (1-8): 2
+
+==================================================
+                 NOTES MANAGER
+==================================================
+1. View All Notes
+2. Add New Note
+3. Search Notes
+4. Edit Note
+5. Delete Note
+6. Export Notes
+7. Back to Main Menu
+
+Enter choice (1-7): 2
+
+==================================================
+                  ADD NEW NOTE
+==================================================
+Enter note title: Python Learning Resources
+Enter note content. Finish by pressing Enter on an empty line.
+Real Python
+Corey Schafer YouTube
+Python Documentation
+
+Note added successfully!
+Note ID: 1
+Created: 2026-06-30 10:30:00
